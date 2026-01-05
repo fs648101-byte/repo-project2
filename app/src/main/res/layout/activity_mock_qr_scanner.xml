@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@android:color/black"
+    android:padding="20dp">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="#2196F3"
+        android:padding="16dp">
+
+        <Button
+            android:id="@+id/btnBackScanner"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="← Back"
+            android:textColor="@android:color/white"
+            android:background="@android:color/transparent"
+            android:textSize="16sp"
+            tools:ignore="HardcodedText" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Demo QR Scanner"
+            android:textColor="@android:color/white"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            tools:ignore="HardcodedText" />
+
+    </LinearLayout>
+
+    <!-- QR Code Icon -->
+    <TextView
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:text="⎙"
+        android:textSize="100sp"
+        android:gravity="center"
+        android:textColor="#2196F3"
+        android:layout_marginTop="50dp"
+        android:layout_gravity="center" />
+
+    <!-- Instructions -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="DEMO MODE: Enter QR code content below"
+        android:textColor="#CCCCCC"
+        android:textSize="16sp"
+        android:gravity="center"
+        android:padding="20dp"
+        android:layout_marginTop="30dp"
+        tools:ignore="HardcodedText" />
+
+    <!-- Mock QR Code Input -->
+    <EditText
+        android:id="@+id/etMockQrCode"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="Enter QR code content"
+        android:textColor="@android:color/white"
+        android:background="#333333"
+        android:padding="16dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="20dp"
+        tools:ignore="HardcodedText" />
+
+    <!-- Scan Button -->
+    <Button
+        android:id="@+id/btnScanMock"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="SCAN DEMO QR"
+        android:textColor="@android:color/white"
+        android:background="#4CAF50"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        tools:ignore="HardcodedText" />
+
+    <!-- Result -->
+    <TextView
+        android:id="@+id/tvResult"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Ready to scan..."
+        android:textColor="#4CAF50"
+        android:textSize="16sp"
+        android:gravity="center"
+        android:padding="20dp"
+        android:layout_marginTop="30dp"
+        android:background="#222222"
+        tools:ignore="HardcodedText" />
+
+</LinearLayout>

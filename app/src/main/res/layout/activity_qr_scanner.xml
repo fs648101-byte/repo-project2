@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@android:color/black"
+    android:gravity="center">
+
+    <!-- Header with Back Button -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="#2196F3"
+        android:padding="16dp">
+
+        <Button
+            android:id="@+id/btnBackScanner"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="← Back"
+            android:textColor="@android:color/white"
+            android:background="@android:color/transparent"
+            android:textSize="16sp"
+            tools:ignore="HardcodedText" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="QR Code Scanner"
+            android:textColor="@android:color/white"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            tools:ignore="HardcodedText" />
+
+    </LinearLayout>
+
+    <!-- Scanner Instructions -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Point camera at QR code"
+        android:textColor="@android:color/white"
+        android:textSize="18sp"
+        android:gravity="center"
+        android:padding="20dp"
+        android:layout_marginTop="50dp"
+        tools:ignore="HardcodedText" />
+
+    <!-- QR Code Icon -->
+    <TextView
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:text="⎙"
+        android:textSize="100sp"
+        android:gravity="center"
+        android:textColor="#2196F3"
+        android:layout_marginTop="30dp"
+        android:layout_marginBottom="30dp" />
+
+    <!-- Instructions -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Camera will open automatically. Align QR code in the center."
+        android:textColor="#CCCCCC"
+        android:textSize="14sp"
+        android:gravity="center"
+        android:padding="16dp"
+        android:lineSpacingExtra="4dp"
+        tools:ignore="HardcodedText" />
+
+    <!-- Scan Result -->
+    <TextView
+        android:id="@+id/tvResult"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Waiting for scan..."
+        android:textColor="#4CAF50"
+        android:textSize="16sp"
+        android:gravity="center"
+        android:padding="20dp"
+        android:layout_marginTop="30dp"
+        android:background="#222222"
+        tools:ignore="HardcodedText" />
+
+</LinearLayout>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1012535467200",
+    "project_id": "smartconnect-e32bf",
+    "storage_bucket": "smartconnect-e32bf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1012535467200:android:8a333ed2d73f3e2bf2a125",
+        "android_client_info": {
+          "package_name": "com.example.smartconnect"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCGSXOGb4MDkeK3a4_JNX8armPoKlxok3Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

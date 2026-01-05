@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App name -->
+    <string name="app_name">Smart Connect</string>
+
+    <!-- Login Activity Strings -->
+    <string name="welcome_back">Welcome Back!</string>
+    <string name="email">Email</string>
+    <string name="email_hint">Enter your email</string>
+    <string name="password">Password</string>
+    <string name="password_hint">Enter your password</string>
+    <string name="login">Login</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="dont_have_account">Don\'t have an account? Sign Up</string>
+
+    <!-- Signup Activity Strings -->
+    <string name="create_account">Create Account</string>
+    <string name="full_name">Full Name</string>
+    <string name="full_name_hint">Enter your full name</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="already_have_account">Already have an account? Login</string>
+
+    <!-- Home Activity Strings -->
+    <string name="logout">Logout</string>
+    <string name="scan_qr">Scan QR Code</string>
+    <string name="scan_now">Scan Now</string>
+    <string name="realtime_chat">Real-time Chat</string>
+    <string name="start_chat">Start Chat</string>
+    <string name="features">Features</string>
+    <string name="scan_qr_description">Scan any QR code to get information</string>
+    <string name="chat_description">Chat with other users in real-time</string>
+
+    <!-- QR Scanner Strings -->
+    <string name="qr_scanner">QR Code Scanner</string>
+    <string name="scan_demo_qr">Scan Demo QR</string>
+    <string name="close_scanner">Close Scanner</string>
+    <string name="scan_result">Scan result will appear here</string>
+
+
+
+
+
+    <!-- Home Activity -->
+
+    <string name="welcome_message">Welcome to Smart Connect</string>
+
+    <string name="no_qr_scanned">No QR scanned yet</string>
+    <string name="scanned_result">Scanned: %s</string>
+    <string name="url_detected">URL detected: %s</string>
+
+
+</resources>
